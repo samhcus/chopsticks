@@ -43,7 +43,7 @@
     "loadtest": "node tools/loadtest.js"
   },
   "dependencies": {
-    "@discordjs/opus": "^0.10.0",
+    "@discordjs/opus": "^0.11.0",
     "@discordjs/voice": "^0.19.2",
     "@napi-rs/canvas": "^0.1.99",
     "@opentelemetry/auto-instrumentations-node": "^0.80.0",
@@ -57,7 +57,7 @@
     "compression": "^1.8.1",
     "connect-redis": "^8.0.1",
     "cors": "^2.8.6",
-    "discord.js": "^14.27.0",
+    "discord.js": "^14.28.1",
     "dotenv": "^16.4.5",
     "epub2": "^3.0.2",
     "express": "^5.2.1",
